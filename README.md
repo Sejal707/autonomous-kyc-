@@ -1,7 +1,6 @@
 # 🆔 Autonomous KYC
 
 > An AI-powered Know Your Customer (KYC) verification platform combining document analysis, face verification, and intelligent risk scoring.
-
 ![JavaScript](https://img.shields.io/badge/JavaScript-72.7%25-yellow)
 ![Python](https://img.shields.io/badge/Python-23.0%25-blue)
 ![CSS](https://img.shields.io/badge/CSS-4.0%25-purple)
